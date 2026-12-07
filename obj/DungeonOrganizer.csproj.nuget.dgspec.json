@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Janek\\Desktop\\infa\\DungeonOrganizer\\DungeonOrganizer.csproj": {}
+    "Z:\\PPRG-Lab-8\\DungeonOrganizer.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Janek\\Desktop\\infa\\DungeonOrganizer\\DungeonOrganizer.csproj": {
+    "Z:\\PPRG-Lab-8\\DungeonOrganizer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Janek\\Desktop\\infa\\DungeonOrganizer\\DungeonOrganizer.csproj",
+        "projectUniqueName": "Z:\\PPRG-Lab-8\\DungeonOrganizer.csproj",
         "projectName": "DungeonOrganizer",
-        "projectPath": "C:\\Users\\Janek\\Desktop\\infa\\DungeonOrganizer\\DungeonOrganizer.csproj",
-        "packagesPath": "C:\\Users\\Janek\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Janek\\Desktop\\infa\\DungeonOrganizer\\obj\\",
+        "projectPath": "Z:\\PPRG-Lab-8\\DungeonOrganizer.csproj",
+        "packagesPath": "C:\\Users\\s37536\\.nuget\\packages\\",
+        "outputPath": "Z:\\PPRG-Lab-8\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Janek\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\s37536\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"

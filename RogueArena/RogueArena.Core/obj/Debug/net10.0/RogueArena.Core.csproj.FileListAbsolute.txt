@@ -1,0 +1,12 @@
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\bin\Debug\net10.0\RogueArena.Core.deps.json
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\bin\Debug\net10.0\RogueArena.Core.dll
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\bin\Debug\net10.0\RogueArena.Core.pdb
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\RogueArena.Core.GeneratedMSBuildEditorConfig.editorconfig
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\RogueArena.Core.AssemblyInfoInputs.cache
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\RogueArena.Core.AssemblyInfo.cs
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\RogueArena.Core.csproj.CoreCompileInputs.cache
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\RogueArena.Core.sourcelink.json
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\RogueArena.Core.dll
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\refint\RogueArena.Core.dll
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\RogueArena.Core.pdb
+Z:\PPRG-Lab-8\RogueArena\RogueArena.Core\obj\Debug\net10.0\ref\RogueArena.Core.dll
